@@ -12,3 +12,4 @@ Roblox game built directly in Roblox Studio through the `Roblox_Studio` MCP serv
 - `roblox-dev`: Roblox/Luau conventions, security, VFX and RNG patterns. Used automatically.
 - `stop-slop`: remove AI writing patterns from prose.
 - `thermo-nuclear-code-quality-review`: strict maintainability review. Run with `/thermo-nuclear-code-quality-review`.
+- `grill-me`: interview you about a plan until every decision is settled. Run with `/grill-me`.
